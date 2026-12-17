@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TOURNEX — Турниры Standknife</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow"></canvas>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark">T</span>
+        <span class="logo-text">TOURN<span>EX</span></span>
+      </a>
+      <nav class="nav">
+        <a href="#tournaments">Турниры</a>
+        <a href="#top">Топ</a>
+        <a href="#rules">Правила</a>
+      </nav>
+      <button id="snowBtn" class="snow-btn active" type="button">❄ Снег</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="glow glow-blue"></div>
+      <div class="glow glow-gold"></div>
+      <div class="container hero-content">
+        <div class="badge">❄ WINTER CUP • STANDKNIFE</div>
+        <h1>TOURN<span>EX</span></h1>
+        <p class="hero-sub">
+          Новогодняя турнирная арена 5×5, 2×2 и 1×1.<br>
+          Собери состав, пройди сетку и забери зимний кубок.
+        </p>
+        <div class="hero-actions">
+          <a href="#tournaments" class="btn btn-primary">Выбрать турнир</a>
+          <button class="btn btn-outline join-btn" data-format="5x5" type="button">Подать заявку</button>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <strong>3</strong>
+            <span>формата</span>
+          </div>
+          <div class="stat">
+            <strong>16</strong>
+            <span>мест в сетке</span>
+          </div>
+          <div class="stat">
+            <strong>2025</strong>
+            <span>winter cup</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tournaments" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ближайшие турниры</h2>
+          <div class="filters">
+            <button class="filter active" data-filter="all" type="button">Все</button>
+            <button class="filter" data-filter="5x5" type="button">5×5</button>
+            <button class="filter" data-filter="2x2" type="button">2×2</button>
+            <button class="filter" data-filter="1x1" type="button">1×1</button>
+          </div>
+        </div>
+
+        <div class="cards">
+          <article class="card featured" data-mode="5x5">
+            <div class="card-top">
+              <span class="tag tag-gold">5×5 • ГЛАВНЫЙ</span>
+              <span class="status open">Регистрация</span>
+            </div>
+            <h3>Winter Cup: Squads</h3>
+            <p class="card-desc">Командный турнир на выбывание. Полный состав из 5 игроков + 1 запасной.</p>
+            <ul class="card-info">
+              <li><span>Дата</span><strong>Скоро (декабрь)</strong></li>
+              <li><span>Места</span><strong>16 команд</strong></li>
+              <li><span>Приз</span><strong class="gold">Уточняется</strong></li>
+            </ul>
+            <button class="btn btn-primary full join-btn" data-format="5x5" type="button">Участвовать</button>
+          </article>
+
+          <article class="card" data-mode="2x2">
+            <div class="card-top">
+              <span class="tag">2×2</span>
+              <span class="status open">Регистрация</span>
+            </div>
+            <h3>Frost Duo Cup</h3>
+            <p class="card-desc">Быстрые матчи напарников. Докажи, что ваша связка — лучшая этой зимой.</p>
+            <ul class="card-info">
+              <li><span>Дата</span><strong>Скоро (декабрь)</strong></li>
+              <li><span>Места</span><strong>16 пар</strong></li>
+              <li><span>Приз</span><strong class="gold">Уточняется</strong></li>
+            </ul>
+            <button class="btn btn-outline full join-btn" data-format="2x2" type="button">Участвовать</button>
+          </article>
+
+          <article class="card" data-mode="1x1">
+            <div class="card-top">
+              <span class="tag">1×1</span>
+              <span class="status soon">Скоро старт</span>
+            </div>
+            <h3>Ice Clutch Duel</h3>
+            <p class="card-desc">Чистый скилл один на один. Без тиммейтов — всё решает твой раунд.</p>
+            <ul class="card-info">
+              <li><span>Дата</span><strong>Скоро (январь)</strong></li>
+              <li><span>Места</span><strong>32 игрока</strong></li>
+              <li><span>Приз</span><strong class="gold">Уточняется</strong></li>
+            </ul>
+            <button class="btn btn-outline full join-btn" data-format="1x1" type="button">Записаться</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="top" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Топ сезона</h2>
+          <span class="hint">Пример таблицы — обновится после матчей</span>
+        </div>
+        <div class="board">
+          <div class="row gold-row"><span class="rank">#1</span><strong>FROSTBYTE</strong><span>5×5</span><b>1 250 pts</b></div>
+          <div class="row"><span class="rank">#2</span><strong>ICEBREAKER</strong><span>5×5</span><b>1 110 pts</b></div>
+          <div class="row"><span class="rank">#3</span><strong>NORTH STAR</strong><span>2×2</span><b>980 pts</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rules" class="section">
+      <div class="container">
+        <h2>Основные правила</h2>
+        <div class="rules-grid">
+          <div class="rule"><span>01</span><p>Любые читы, софт и багоюз — мгновенная дисквалификация без возврата.</p></div>
+          <div class="rule"><span>02</span><p>Явка в лобби за 10 минут до начала матча. Опоздание свыше 10 минут — техпоражение.</p></div>
+          <div class="rule"><span>03</span><p>После матча оба капитана отправляют скриншот итогового счёта судье.</p></div>
+          <div class="rule"><span>04</span><p>Уважение к соперникам и организаторам. Оскорбления запрещены.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>TOURNEX</strong> — независимая турнирная площадка для Standknife.</p>
+      <p class="hint">Winter Cup • Не является официальным проектом разработчиков игры</p>
+    </div>
+  </footer>
+
+  <div id="modal" class="modal">
+    <div class="modal-box">
+      <button id="closeModal" class="close-btn" type="button">×</button>
+      <h3>Заявка на турнир</h3>
+      <p class="hint">Пароли и коды вводить не нужно — только контакт для связи.</p>
+      <form id="regForm">
+        <label>Формат
+          <select id="fFormat">
+            <option value="5x5">5×5 — Команда</option>
+            <option value="2x2">2×2 — Дуо</option>
+            <option value="1x1">1×1 — Соло</option>
+          </select>
+        </label>
+        <label>Название команды или ник
+          <input id="fName" type="text" placeholder="Например: FrostByte" maxlength="32" required>
+        </label>
+        <label>Telegram капитана
+          <input id="fTg" type="text" placeholder="@username" maxlength="32" required>
+        </label>
+        <label>Игровой ID
+          <input id="fId" type="text" placeholder="Например: 12345678" maxlength="20" required>
+        </label>
+        <button type="submit" class="btn btn-primary full">Отправить заявку</button>
+      </form>
+      <div id="formResult" class="result"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- КОНЕЦ INDEX.HTML -->
